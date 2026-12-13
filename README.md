@@ -189,3 +189,5 @@ Shirriff's die analysis.
 
 Mz7 is an independent project and is not affiliated with Yamaha. DX7 is a trademark of
 Yamaha Corporation.
+
+An ALG SOFTWARE® project.
